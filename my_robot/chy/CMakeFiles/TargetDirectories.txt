@@ -1,0 +1,3 @@
+/home/chen/my_robot/chy/CMakeFiles/robot.dir
+/home/chen/my_robot/chy/CMakeFiles/edit_cache.dir
+/home/chen/my_robot/chy/CMakeFiles/rebuild_cache.dir
